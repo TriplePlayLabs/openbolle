@@ -46,7 +46,7 @@ The renders shade the logo darker so you can see it; the print is one colour.
 
 ## Stick
 
-- Thin conforming 3M VHB (such as 5952), cut to a 50 mm circle.
+- Thin conforming 3M VHB, about 1.1 mm thick (such as 5952), cut to a 50 mm circle. Ready-made 50 mm round pads are hard to find in Europe. A [10 × 25 cm sheet of 3M VHB](https://www.amazon.de/dp/B0CSJ8LP98) gives you ten circles: draw around the carrier and cut with scissors. Thin dashcam pads made for glass are not a good substitute; they don't follow a textured dashboard.
 - Clean the dashboard with isopropyl alcohol. Many dashboards are polyolefin (TPO); VHB only holds well there with primer (3M Primer 94). Press for 30 s and wait 24 hours before putting Bolle on.
 - VHB is rated for long-term use up to about 93 °C. A dark dashboard in full summer sun can get hotter.
 
