@@ -16,13 +16,27 @@ Bolle also fits straight onto the carrier without the coupling (slide and click,
 
 The coupling's tongue is split lengthwise and each half sits on a thin leaf spring. Pressing Bolle down squeezes the halves in; once past the opening they spring back under the slot walls. At rest they press 0.18 mm against the slanted walls, which pulls Bolle down onto the coupling so it does not rattle. Estimated force: about 25 N on, 23 N off.
 
+## Logo
+
+Both parts carry the openBolle logo, recessed 0.6 mm (three 0.2 mm layers). Shape, slot and springs are unchanged.
+
+- **Underside of the carrier:** the stacked logo (the O above, `openbolle` below), 40.6 × 29.4 mm. It reads upright when you flip the carrier over towards you. The tape side stays flat, so first-layer adhesion and the VHB bond are unaffected apart from the logo area itself; the recesses are bridged in the fourth layer (no supports).
+- **Both sides of the coupling:** the O mark, 12 mm across, upright when Bolle sits on it. It stays clear of the spring chamber and the slot (at least 2.9 mm of wall behind it).
+
+All lines are at least 0.8 mm wide for a 0.4 mm nozzle. Turn on elephant-foot compensation in your slicer (about 0.1–0.15 mm) so the small openings in the first layer stay open.
+
+![underside of the carrier](carrier-underside.png)
+![side of the coupling](coupling-side.png)
+
+The renders shade the logo darker so you can see it; the print is one colour.
+
 ## Files
 
 | file | what |
 |---|---|
 | `openbolle-coupling-click-test.3mf` / `.stl` | **print this first:** three short couplings with leaf springs of 1.0 / 1.2 / 1.4 mm (number on the side) |
-| `openbolle-coupling.3mf` / `.stl` | the coupling, standing on its front face (1.2 mm springs) |
-| `openbolle-carrier.3mf` / `.stl` | the carrier, flat on the tape side |
+| `openbolle-coupling.3mf` / `.stl` | the coupling, standing on its front face (1.2 mm springs), with the O mark on both sides |
+| `openbolle-carrier.3mf` / `.stl` | the carrier, flat on the tape side, with the logo recessed in the underside |
 
 ## Print
 
