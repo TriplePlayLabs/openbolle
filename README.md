@@ -11,6 +11,10 @@ Bolle started with a simple idea. Could a round screen give you directions, show
 
 ![Your phone connects to Bolle over Bluetooth. Bolle shows GPS speed and runs accessory apps. Wi-Fi connects it to voice services, server apps and updates.](design/hoe-bolle-werkt.svg)
 
+Without Wi-Fi, Bolle shows your speed and the limit from its built-in map, and warns for speed cameras, average-speed checks and red-light cameras. Paired with your iPhone it shows music, calls and messages. It also suggests a break after two hours of driving, reminds you to check the back seat, warns when a low sun is straight ahead and gives each trip an eco score. To switch apps without your voice, swipe up from the bottom edge.
+
+With Wi-Fi it adds route planning, traffic jams and matrix signs, low-emission and zero-emission zones, bridge openings, closures and events for the day, a departure tip, fuel stations and chargers with the price per kWh and a free charger as backup, air quality, the weather and your car's MOT date. Ask "Hey Bolle" a question, including "are we there yet?". Updates install by themselves while you are parked.
+
 ## Build your own
 
 Start with the [build guide](https://openbolle.nl/docs/bolle). It lists the parts and explains how to put them together. The case print files and the full parts list, including the screws, are in [models/case/v1/](models/case/v1/), which also explains how to print them. The same files are attached to each [release](https://github.com/jolynstudios/openbolle/releases). Then connect Bolle by USB and open the [installer](https://openbolle.nl/installeren). The site and device menus are in Dutch.
