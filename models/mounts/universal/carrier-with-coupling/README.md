@@ -1,0 +1,45 @@
+# Universal carrier with coupling
+
+A round stick-on carrier for Bolle ([case v1](../../../case/v1/)) on any flat dashboard, held with 3M VHB tape. On top sits the long **coupling**: you press Bolle straight onto it and pull it straight off. No sliding, no magnet. The same coupling also fits the [Tesla mount](../../tesla/model-3-y-dashboard/).
+
+![carrier](carrier.png)
+
+## How it fits together
+
+| bottom to top | what | how it holds |
+|---|---|---|
+| **carrier** | round (54 mm), flat underneath for VHB tape, with the same dovetail tongue and click nubs as the Tesla mount | taped |
+| **coupling** | underneath a copy of Bolle's foot slot, on top a **sprung dovetail** | slides onto the carrier (or the Tesla mount) once and clicks there |
+| **Bolle** | unchanged | press on, pull off |
+
+Bolle also fits straight onto the carrier without the coupling (slide and click, like on the Tesla mount).
+
+The coupling's tongue is split lengthwise and each half sits on a thin leaf spring. Pressing Bolle down squeezes the halves in; once past the opening they spring back under the slot walls. At rest they press 0.18 mm against the slanted walls, which pulls Bolle down onto the coupling so it does not rattle. Estimated force: about 25 N on, 23 N off.
+
+## Files
+
+| file | what |
+|---|---|
+| `openbolle-coupling-click-test.3mf` / `.stl` | **print this first:** three short couplings with leaf springs of 1.0 / 1.2 / 1.4 mm (number on the side) |
+| `openbolle-coupling.3mf` / `.stl` | the coupling, standing on its front face (1.2 mm springs) |
+| `openbolle-carrier.3mf` / `.stl` | the carrier, flat on the tape side |
+
+## Print
+
+1. **Click test first.** Press Bolle onto each test piece and pull it off. Pick the thickest spring that still comes off comfortably with one hand. The coupling file uses 1.2 mm; if another one feels better, ask on [openbolle.nl](https://openbolle.nl).
+2. **PETG or ASA, not PLA.** A dashboard in the sun reaches 70–90 °C; PLA softens around 55 °C and the springs lose their tension. ASA lasts longest, PETG is easiest.
+3. 0.2 mm layers, 3–4 walls, no supports. Keep the supplied orientation. No brim on the coupling unless your printer struggles with small footprints (then a 3 mm brim on the coupling only).
+
+## Stick
+
+- Thin conforming 3M VHB (such as 5952), cut to a 50 mm circle.
+- Clean the dashboard with isopropyl alcohol. Many dashboards are polyolefin (TPO); VHB only holds well there with primer (3M Primer 94). Press for 30 s and wait 24 hours before putting Bolle on.
+- VHB is rated for long-term use up to about 93 °C. A dark dashboard in full summer sun can get hotter.
+
+## Good to know
+
+- With the coupling, Bolle sits 16.7 mm higher than directly on the Tesla mount.
+- When braking, only the nubs keep Bolle from sliding out of the open end of the slot. Check with the click test that Bolle resists a firm push along the slot, also when warm.
+- If it rattles, stick a strip of thin felt on top of the coupling. If the click is too heavy, use the thinner spring.
+
+Design © 2026 openBolle · [openbolle.nl](https://openbolle.nl) · CC BY-SA 4.0 ([licence](../../../case/v1/LICENSE))
