@@ -11,9 +11,9 @@ Bolle started with a simple idea. Could a round screen give you directions, show
 
 ![Your phone connects to Bolle over Bluetooth. Bolle shows GPS speed and runs accessory apps. Wi-Fi connects it to voice services, server apps and updates.](design/hoe-bolle-werkt.svg)
 
-Without Wi-Fi, Bolle shows your speed and the limit from its built-in map, and warns for speed cameras, average-speed checks and red-light cameras. Paired with your iPhone it shows music, calls and messages. It also suggests a break after two hours of driving, reminds you to check the back seat, warns when a low sun is straight ahead and gives each trip an eco score. To switch apps without your voice, swipe up from the bottom edge.
+Without Wi-Fi, Bolle shows your speed and the limit from its built-in map, and warns for speed cameras, average-speed checks and red-light cameras. Paired with your iPhone it shows music, calls and messages. It also suggests a break after two hours of driving, reminds you to check the back seat, warns when a low sun is straight ahead and gives each trip an eco score. To switch apps without your voice, swipe up from the bottom edge. When nothing needs your attention, Bolle just looks at you with two eyes, and a small pet that looks like the O in the logo grows with every kilometre you drive.
 
-With Wi-Fi it adds route planning, traffic jams and matrix signs, low-emission and zero-emission zones, bridge openings, closures and events for the day, a departure tip, fuel stations and chargers with the price per kWh and a free charger as backup, air quality, the weather and your car's MOT date. Ask "Hey Bolle" a question, including "are we there yet?". Updates install by themselves while you are parked.
+With Wi-Fi it adds route planning, traffic jams and matrix signs, low-emission and zero-emission zones, bridge openings, closures and events for the day, a departure tip, fuel stations and chargers with the price per kWh and a free charger as backup, air quality, the weather and your car's MOT date. Ask "Hey Bolle" a question, including "are we there yet?". Updates install by themselves while you are parked. The status screen shows how strong the Wi-Fi signal is, and if an app for your car reports the car's own speed, Bolle can use that when GPS has no reception.
 
 ## Build your own
 
