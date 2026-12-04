@@ -13,7 +13,16 @@ Bolle started with a simple idea. Could a round screen give you directions, show
 
 Without Wi-Fi, Bolle shows your speed and the limit from its built-in map, and warns for speed cameras, average-speed checks and red-light cameras. Paired with your iPhone it shows music, calls and messages. It also suggests a break after two hours of driving, reminds you to check the back seat, warns when a low sun is straight ahead and gives each trip an eco score. To switch apps without your voice, swipe up from the bottom edge. When nothing needs your attention, Bolle just looks at you with two eyes, and a small pet that looks like the O in the logo grows with every kilometre you drive.
 
-With Wi-Fi it adds route planning, traffic jams and matrix signs, low-emission and zero-emission zones, bridge openings, closures and events for the day, a departure tip, fuel stations and chargers with the price per kWh and a free charger as backup, air quality, the weather and your car's MOT date. Ask "Hey Bolle" a question, including "are we there yet?". Updates install by themselves while you are parked. The status screen shows how strong the Wi-Fi signal is, and if an app for your car reports the car's own speed, Bolle can use that when GPS has no reception.
+With Wi-Fi it adds route planning, traffic jams and matrix signs, low-emission and zero-emission zones, bridge openings, closures and events for the day, a departure tip, the nearest fast chargers with free points or fuel stations that are open (one tap starts navigation), a free charger as backup when yours gets taken, air quality, the weather and your car's MOT date. Ask "Hey Bolle" a question, including "are we there yet?". Updates install by themselves while you are parked. The status screen shows how strong the Wi-Fi signal is, and if an app for your car reports the car's own speed, Bolle can use that when GPS has no reception.
+
+## Where it stands
+
+The current version is BolleOS 1.0.21. Updates arrive over Wi-Fi and Bolle accepts only signed ones. Recent changes:
+
+- **Simpler controls.** Double-tap the home screen for a menu of four choices. Swipe right to go back. The clock and the pet share one screen, and every alert has the same layout. The pet asks for what it needs, and one button below it does that.
+- **No key to enter.** A new Bolle registers itself with the platform once it has Wi-Fi.
+- **Traffic sharing, if you say yes.** Bolle asks once whether it may share anonymously how traffic moves. Each trip gets a random number, and the first and last 500 metres are never sent. The platform detects traffic jams from the shared trips and shows them on a [live dashboard](https://openbolle.nl/dashboard), next to open data such as NDW traffic, bridges, air quality and fast chargers.
+- **Low battery or tank.** An app for a car brand can tell Bolle how full the battery or tank is, and the car's own speed. Every brand uses [the same format](https://openbolle.nl/docs/ontwikkelen/naslag/voertuig). When the level runs low, Bolle shows the nearest charger or station by itself. The Tesla app is the first to do this.
 
 ## Build your own
 
