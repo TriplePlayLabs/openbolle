@@ -1,0 +1,39 @@
+# Geheimen: horen nooit in deze openbare repo
+.env
+.env.*
+!.env.example
+*.pem
+# een publieke sleutel die bewust openbaar is, heet publiek.pem
+!publiek.pem
+!**/publiek.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+geheimen/
+keys.txt
+secrets/
+
+# Bouwuitvoer en afhankelijkheden
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+
+# Slicer- en CAD-restanten
+*.gcode
+*.bgcode
+*.FCBak
+*.blend1
+
+# Systeem en editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~

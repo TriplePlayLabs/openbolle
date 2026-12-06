@@ -16,7 +16,7 @@ The app runs on the iPhone. It is in testing and not in the App Store yet.
 - **Navigation** with its own map and turn-by-turn directions, for a car or a motorcycle.
 - **Traffic and speed cameras** from open data: traffic jams, incidents, the speed limit and fixed cameras.
 - **Nearby** fuel stations and fast chargers, the weather and rain.
-- **Bolle, the pet.** It hatches from an egg and grows up from how you drive: calm driving makes it grow.
+- **Bolle, the pet.** It hatches from an egg and grows up as you drive. Calm driving does it good.
 - **Apps** such as Homey and Tesla, from the openBolle store or a store you add yourself.
 - **A leaderboard**, only if you join.
 - **Traffic sharing**, only if you say yes. Each trip gets a random number and the first and last 500 metres are never sent. [Wat we verzamelen](https://openbolle.nl/docs/hoe-het-werkt/wat-we-verzamelen) lists exactly what is collected, how long it is kept and who never gets it.
@@ -34,7 +34,7 @@ Read more in the [Bolle guide](https://openbolle.nl/docs/bolle).
 
 ## What is open
 
-- **Open data.** openBolle runs on free sources that allow commercial use, such as OpenStreetMap, NDW traffic data and PDOK addresses. The openBolle server fetches and caches them, so the app and Bolle talk to openbolle.nl only. The few exceptions (such as the map tiles in the app) are listed too. The [sources page](https://openbolle.nl/docs/hoe-het-werkt/bronnen) names every source, its licence and the required attribution.
+- **Open data.** openBolle runs on open sources that allow commercial use, such as OpenStreetMap, NDW traffic data and PDOK addresses. The openBolle server fetches and caches them, so the app and Bolle talk to openbolle.nl only. The few exceptions (such as the map tiles in the app) are listed too. The [sources page](https://openbolle.nl/docs/hoe-het-werkt/bronnen) names every source, its licence and the required attribution.
 - **An open device.** Bolle is never locked down. You build it yourself and you can always flash your own software over USB.
 - **Signed updates.** BolleOS only accepts over-the-air updates signed by openBolle. The signed bundles are attached to each [release](https://github.com/jolynstudios/openbolle/releases).
 - **Open apps.** Anyone can build an app or run a store. The tools, the SDK and the examples are in [openbolle-apps](https://github.com/jolynstudios/openbolle-apps).
