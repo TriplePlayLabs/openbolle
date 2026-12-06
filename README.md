@@ -34,7 +34,7 @@ For the car, print a mount from [models/mounts/](models/mounts/), sorted by car 
 
 The architecture is described (in Dutch) under [How it works](https://openbolle.nl/docs/hoe-het-werkt): the openBolle phone app, Bolle itself, the openBolle server and how they talk to each other, plus security and the API.
 
-openBolle runs on open data, such as OpenStreetMap, NDW traffic data, PDOK addresses, RDW vehicle data and CBS statistics. Only the openBolle server fetches these sources, and it caches them; the app and Bolle only talk to openbolle.nl. The [sources page](https://openbolle.nl/docs/hoe-het-werkt/bronnen) lists every source, its licence and the required attribution.
+openBolle runs on open data, such as OpenStreetMap, NDW traffic data, PDOK addresses, RDW vehicle data and CBS statistics. The openBolle server fetches these sources and caches them, so the app and Bolle get their data from openbolle.nl; the few exceptions (such as the map tiles in the app) are listed too. The [sources page](https://openbolle.nl/docs/hoe-het-werkt/bronnen) lists every source, its licence and the required attribution.
 
 ## Explore the project
 
