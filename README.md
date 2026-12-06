@@ -15,7 +15,7 @@ The app runs on the iPhone. It is in testing and not in the App Store yet.
 
 - **Navigation** with its own map and turn-by-turn directions, for a car or a motorcycle.
 - **Traffic and speed cameras** from open data: traffic jams, incidents, the speed limit and fixed cameras.
-- **Nearby** fuel stations and fast chargers, the weather and rain.
+- **Nearby** fuel stations and fast chargers, and the weather.
 - **Bolle, the pet.** It hatches from an egg and grows up as you drive. Calm driving does it good.
 - **Apps** such as Homey and Tesla, from the openBolle store or a store you add yourself.
 - **A leaderboard**, only if you join.
