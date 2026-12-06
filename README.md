@@ -30,6 +30,12 @@ Start with the [build guide](https://openbolle.nl/docs/bolle). It lists the part
 
 For the car, print a mount from [models/mounts/](models/mounts/), sorted by car brand. There is one for the [Tesla Model 3 and Model Y dashboard](models/mounts/tesla/model-3-y-dashboard/) and a [universal carrier with coupling](models/mounts/universal/carrier-with-coupling/) for any flat dashboard.
 
+## How it works
+
+The architecture is described (in Dutch) under [How it works](https://openbolle.nl/docs/hoe-het-werkt): the openBolle phone app, Bolle itself, the openBolle server and how they talk to each other, plus security and the API.
+
+openBolle runs on open data, such as OpenStreetMap, NDW traffic data, PDOK addresses, RDW vehicle data and CBS statistics. Only the openBolle server fetches these sources, and it caches them; the app and Bolle only talk to openbolle.nl. The [sources page](https://openbolle.nl/docs/hoe-het-werkt/bronnen) lists every source, its licence and the required attribution.
+
 ## Explore the project
 
 The [design folder](design/) holds the artwork. For setup, operation and the software behind Bolle, visit [openbolle.nl](https://openbolle.nl/). To build an app, follow the [development guide](https://openbolle.nl/docs/ontwikkelen/) or open the [English tools and examples](https://github.com/jolynstudios/openbolle-apps).
