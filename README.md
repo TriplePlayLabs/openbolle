@@ -3,41 +3,62 @@
   <img src="design/openbolle_logo_licht.png" width="320" alt="openBolle">
 </picture>
 
-# A small companion for your dashboard
+# openBolle
 
-Bolle started with a simple idea. Could a round screen give you directions, show your speed and answer a question while your phone stays in your pocket? Its face has two eyes. Its printed case holds the screen, GPS, speaker and battery.
+openBolle is a driving companion built on open data. The **openBolle app** on your phone is the heart of it. **Bolle**, a small round screen for the dashboard that you build yourself, is the companion next to the app. The app works fine without a Bolle.
 
-## What Bolle does
+The app, the site and the device menus are in Dutch.
 
-![Your phone connects to Bolle over Bluetooth. Bolle shows GPS speed and runs accessory apps. Wi-Fi connects it to voice services, server apps and updates.](design/hoe-bolle-werkt.svg)
+## The openBolle app
 
-Without Wi-Fi, Bolle shows your speed and the limit from its built-in map, and warns for speed cameras, average-speed checks and red-light cameras. Paired with your iPhone it shows music, calls and messages. It also suggests a break after two hours of driving, reminds you to check the back seat, warns when a low sun is straight ahead and gives each trip an eco score. To switch apps without your voice, swipe up from the bottom edge. When nothing needs your attention, Bolle just looks at you with two eyes, and a small pet that looks like the O in the logo grows with every kilometre you drive.
+The app runs on the iPhone. It is in testing and not in the App Store yet.
 
-With Wi-Fi it adds route planning, traffic jams and matrix signs, low-emission and zero-emission zones, bridge openings, closures and events for the day, a departure tip, the nearest fast chargers with free points or fuel stations that are open (one tap starts navigation), a free charger as backup when yours gets taken, air quality, the weather and your car's MOT date. Ask "Hey Bolle" a question, including "are we there yet?". Updates install by themselves while you are parked. The status screen shows how strong the Wi-Fi signal is, and if an app for your car reports the car's own speed, Bolle can use that when GPS has no reception.
+- **Navigation** with its own map and turn-by-turn directions, for a car or a motorcycle.
+- **Traffic and speed cameras** from open data: traffic jams, incidents, the speed limit and fixed cameras.
+- **Nearby** fuel stations and fast chargers, the weather and rain.
+- **Bolle, the pet.** It hatches from an egg and grows up from how you drive: calm driving makes it grow.
+- **Apps** such as Homey and Tesla, from the openBolle store or a store you add yourself.
+- **A leaderboard**, only if you join.
+- **Traffic sharing**, only if you say yes. Each trip gets a random number and the first and last 500 metres are never sent. [Wat we verzamelen](https://openbolle.nl/docs/hoe-het-werkt/wat-we-verzamelen) lists exactly what is collected, how long it is kept and who never gets it.
 
-## Where it stands
+Read more in the [app guide](https://openbolle.nl/docs/app).
 
-The current version is BolleOS 1.0.21. Updates arrive over Wi-Fi and Bolle accepts only signed ones. Recent changes:
+## Bolle, the round screen
 
-- **Simpler controls.** Double-tap the home screen for a menu of four choices. Swipe right to go back. The clock and the pet share one screen, and every alert has the same layout. The pet asks for what it needs, and one button below it does that.
-- **No key to enter.** A new Bolle registers itself with the platform once it has Wi-Fi.
-- **Traffic sharing, if you say yes.** Bolle asks once whether it may share anonymously how traffic moves. Each trip gets a random number, and the first and last 500 metres are never sent. The platform detects traffic jams from the shared trips and shows them on a [live dashboard](https://openbolle.nl/dashboard), next to open data such as NDW traffic, bridges, air quality and fast chargers.
-- **Low battery or tank.** An app for a car brand can tell Bolle how full the battery or tank is, and the car's own speed. Every brand uses [the same format](https://openbolle.nl/docs/ontwikkelen/naslag/voertuig). When the level runs low, Bolle shows the nearest charger or station by itself. The Tesla app is the first to do this.
+Bolle is a round screen in a printed case, with GPS, a speaker and a battery. It runs BolleOS.
 
-## Build your own
+- **Next to the app:** the phone's navigation shows on Bolle (arrow, distance, lanes), Bolle uses the phone's internet over Bluetooth, and the pet is saved in the app. Sensitive steps need a tap on Bolle itself.
+- **On its own:** Bolle keeps working without the app. It shows your speed and the limit from its built-in map, warns for fixed speed cameras, navigates over Wi-Fi or a hotspot, and shows music, calls and messages from your iPhone. When nothing needs your attention, it looks at you with two eyes.
 
-Start with the [build guide](https://openbolle.nl/docs/bolle). It lists the parts and explains how to put them together. The case print files and the full parts list, including the screws, are in [models/case/v1/](models/case/v1/), which also explains how to print them. The same files are attached to each [release](https://github.com/jolynstudios/openbolle/releases). Then connect Bolle by USB and open the [installer](https://openbolle.nl/installeren). The site and device menus are in Dutch.
+Read more in the [Bolle guide](https://openbolle.nl/docs/bolle).
+
+## What is open
+
+- **Open data.** openBolle runs on free sources that allow commercial use, such as OpenStreetMap, NDW traffic data and PDOK addresses. The openBolle server fetches and caches them, so the app and Bolle talk to openbolle.nl only. The few exceptions (such as the map tiles in the app) are listed too. The [sources page](https://openbolle.nl/docs/hoe-het-werkt/bronnen) names every source, its licence and the required attribution.
+- **An open device.** Bolle is never locked down. You build it yourself and you can always flash your own software over USB.
+- **Signed updates.** BolleOS only accepts over-the-air updates signed by openBolle. The signed bundles are attached to each [release](https://github.com/jolynstudios/openbolle/releases).
+- **Open apps.** Anyone can build an app or run a store. The tools, the SDK and the examples are in [openbolle-apps](https://github.com/jolynstudios/openbolle-apps).
+- **An open view of the traffic.** The [live dashboard](https://openbolle.nl/dashboard) shows the combined, anonymous traffic picture next to the open data.
+
+The source of BolleOS and of the app is private. BolleOS is distributed as a signed download for use on your own device.
+
+## Build your own Bolle
+
+Start with the [build guide](https://openbolle.nl/docs/bolle). It lists the parts and explains how to put them together. The case print files and the full parts list, including the screws, are in [models/case/v1/](models/case/v1/), which also explains how to print them. The same files are attached to each [release](https://github.com/jolynstudios/openbolle/releases). Then connect Bolle by USB and open the [installer](https://openbolle.nl/installeren) in Chrome or Edge.
 
 For the car, print a mount from [models/mounts/](models/mounts/), sorted by car brand. There is one for the [Tesla Model 3 and Model Y dashboard](models/mounts/tesla/model-3-y-dashboard/) and a [universal carrier with coupling](models/mounts/universal/carrier-with-coupling/) for any flat dashboard.
 
-## How it works
+## Documentation
 
-The architecture is described (in Dutch) under [How it works](https://openbolle.nl/docs/hoe-het-werkt): the openBolle phone app, Bolle itself, the openBolle server and how they talk to each other, plus security and the API.
+All documentation is on [openbolle.nl](https://openbolle.nl/) (in Dutch):
 
-openBolle runs on open data, such as OpenStreetMap, NDW traffic data, PDOK addresses, RDW vehicle data and CBS statistics. The openBolle server fetches these sources and caches them, so the app and Bolle get their data from openbolle.nl; the few exceptions (such as the map tiles in the app) are listed too. The [sources page](https://openbolle.nl/docs/hoe-het-werkt/bronnen) lists every source, its licence and the required attribution.
+- [The openBolle app](https://openbolle.nl/docs/app)
+- [Bolle: build, install and use](https://openbolle.nl/docs/bolle)
+- [How it works](https://openbolle.nl/docs/hoe-het-werkt): the app, Bolle, the server and how they talk to each other, plus security and the API
+- [Build an app](https://openbolle.nl/docs/ontwikkelen), with [English tools and examples](https://github.com/jolynstudios/openbolle-apps)
+- [Wat we verzamelen](https://openbolle.nl/docs/hoe-het-werkt/wat-we-verzamelen): what is collected and what is not
+- [Live traffic dashboard](https://openbolle.nl/dashboard)
 
-## Explore the project
+## Licences
 
-The [design folder](design/) holds the artwork. For setup, operation and the software behind Bolle, visit [openbolle.nl](https://openbolle.nl/). To build an app, follow the [development guide](https://openbolle.nl/docs/ontwikkelen/) or open the [English tools and examples](https://github.com/jolynstudios/openbolle-apps).
-
-The case and the mounts in [models/](models/) use CC BY-SA 4.0. BolleOS is distributed as a signed download for use on your own device. Its source is private. Apps and the SDK have their own licences.
+The case and the mounts in [models/](models/) use CC BY-SA 4.0. The [design folder](design/) holds the artwork. Apps and the SDK have their own licences.
