@@ -21,7 +21,7 @@ The app runs on the iPhone. It is in testing and not in the App Store yet.
 - **A leaderboard**, only if you join.
 - **Traffic sharing**, only if you say yes. Each trip gets a random number and the first and last 500 metres are never sent. [Wat we verzamelen](https://openbolle.nl/docs/hoe-het-werkt/wat-we-verzamelen) lists exactly what is collected, how long it is kept and who never gets it.
 
-Read more in the [app guide](https://openbolle.nl/docs/app).
+Read more in [how it works](https://openbolle.nl/docs/hoe-het-werkt).
 
 ## Bolle, the round screen
 
@@ -52,7 +52,6 @@ For the car, print a mount from [models/mounts/](models/mounts/), sorted by car 
 
 All documentation is on [openbolle.nl](https://openbolle.nl/) (in Dutch):
 
-- [The openBolle app](https://openbolle.nl/docs/app)
 - [Bolle: build, install and use](https://openbolle.nl/docs/bolle)
 - [How it works](https://openbolle.nl/docs/hoe-het-werkt): the app, Bolle, the server and how they talk to each other, plus security and the API
 - [Build an app](https://openbolle.nl/docs/ontwikkelen), with [English tools and examples](https://github.com/jolynstudios/openbolle-apps)
