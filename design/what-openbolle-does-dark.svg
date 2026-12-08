@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 966" width="720" height="966" role="img" aria-labelledby="title desc" font-family="Figtree, system-ui, sans-serif">
+  <title id="title">What openBolle does</title>
+  <desc id="desc">The openBolle app on iPhone or Android has the map, navigation, traffic, speed cameras, fuel and chargers nearby, and apps from the store. Over Bluetooth it gives the openBolle device the route, internet, messages and music. The device shows speed, the limit and fixed cameras from its own map without internet, has two eyes that react to your driving and a pet that grows up while you drive. Over Wi-Fi or the phone it talks only to the openBolle server, which brings traffic from open data, apps from the store, anonymous traffic sharing if you say yes, and signed updates. On iPhone messages and music go straight to the device, on Android through the app. Voice comes later.</desc>
+  <style>
+    .heading{font-size:38px;font-weight:800;letter-spacing:-1px}
+    .name{font-size:30px;font-weight:800;letter-spacing:-.6px}
+    .body{font-size:22px;font-weight:500}
+    .link{font-size:22px;font-weight:700}
+    .small{font-size:19px;font-weight:500}
+    .strong{font-weight:800}
+    .st{font-weight:800;fill:#141416}
+  </style>
+  <rect width="720" height="966" rx="28" fill="#141416"/>
+  <text x="32" y="64" class="heading" fill="#FFF1E6">What openBolle does</text>
+  <rect x="24" y="96" width="672" height="186" rx="22" fill="#1F1F23" stroke="#2E2E33" stroke-width="2"/>
+  <g fill="none" stroke="#FFF1E6" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><rect x="55" y="120" width="44" height="72" rx="10"/><path d="M70 129h14m-11 54h8"/></g>
+  <text x="128" y="142" class="name" fill="#FFF1E6">The openBolle app</text>
+  <text x="128" y="180" class="body" fill="#FFF1E6">Map, navigation, traffic and speed cameras.</text>
+  <text x="128" y="214" class="body" fill="#FFF1E6">Fuel and fast chargers nearby, and the weather.</text>
+  <text x="128" y="248" class="body" fill="#FFF1E6">Apps from the store, such as Homey and Tesla.</text>
+  <g transform="translate(497 80) rotate(3 94.5 17.5)"><rect x="0" y="3" width="189" height="35" rx="12" fill="#141416" opacity=".18"/><rect x="0" y="0" width="189" height="35" rx="12" fill="#3CC8F0" stroke="#141416" stroke-width="3"/><text x="94.5" y="23.62" text-anchor="middle" class="st" font-size="17">iPhone and Android</text></g>
+  <path d="M77 288v52m-8-42 8-10 8 10m-16 32 8 10 8-10" fill="none" stroke="#FF8A4C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><text x="128" y="312" class="link" fill="#FF8A4C">Bluetooth</text><text x="128" y="337" class="small" fill="#A39A92">The route, the internet, messages and music.</text>
+  <rect x="24" y="354" width="672" height="220" rx="22" fill="#0B0B0D" stroke="#FF6A1A" stroke-width="2"/>
+  <svg x="40" y="374" width="76" height="76" viewBox="0 0 100 100"><ellipse cx="34" cy="92" rx="12" ry="6.5" fill="#FF6A1A"/><ellipse cx="66" cy="92" rx="12" ry="6.5" fill="#FF6A1A"/><circle cx="50" cy="46" r="44" fill="#FF6A1A"/><circle cx="54" cy="48" r="31" fill="#0B0B0D"/><rect x="41" y="37" width="8" height="19" rx="4" fill="#FFFFFF"/><path d="M55 45 Q61.5 53 68 45" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/></svg>
+  <text x="128" y="400" class="name" fill="#FFF1E6">openBolle in your car</text>
+  <text x="128" y="438" class="body" fill="#FFF1E6">Speed, limit and fixed cameras from its own map.</text>
+  <text x="128" y="472" class="body" fill="#FFF1E6">Two eyes that react to how you drive.</text>
+  <text x="128" y="506" class="body" fill="#FFF1E6">A pet that grows up while you drive.</text>
+  <text x="128" y="540" class="body" fill="#FFF1E6">Calls, messages and music from your phone.</text>
+  <g transform="translate(497 338) rotate(-3 94.5 17.5)"><rect x="0" y="3" width="189" height="35" rx="12" fill="#141416" opacity=".18"/><rect x="0" y="0" width="189" height="35" rx="12" fill="#34C759" stroke="#141416" stroke-width="3"/><text x="94.5" y="23.62" text-anchor="middle" class="st" font-size="17">No internet needed</text></g>
+  <path d="M77 580v52m-8-42 8-10 8 10m-16 32 8 10 8-10" fill="none" stroke="#FF8A4C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><text x="128" y="604" class="link" fill="#FF8A4C">Wi-Fi or the phone</text><text x="128" y="629" class="small" fill="#A39A92">It only talks to openbolle.nl.</text>
+  <rect x="24" y="646" width="672" height="220" rx="22" fill="#3A2418" stroke="#3A2418" stroke-width="2"/>
+  <g fill="none" stroke="#FFF1E6" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><rect x="52" y="676" width="52" height="18" rx="5"/><rect x="52" y="701" width="52" height="18" rx="5"/><path d="M61 685h3m-3 25h3"/></g>
+  <text x="128" y="692" class="name" fill="#FFF1E6">openBolle server</text>
+  <text x="128" y="730" class="body" fill="#FFF1E6">Traffic and incidents from open data.</text>
+  <text x="128" y="764" class="body" fill="#FFF1E6">Apps from the openBolle store.</text>
+  <text x="128" y="798" class="body" fill="#FFF1E6">Anonymous traffic sharing</text>
+  <text x="128" y="832" class="body" fill="#FFF1E6">Signed BolleOS updates.</text>
+  <g transform="translate(414 771) rotate(-3 98.5 17.5)"><rect x="0" y="3" width="197" height="35" rx="12" fill="#141416" opacity=".18"/><rect x="0" y="0" width="197" height="35" rx="12" fill="#FFD23F" stroke="#141416" stroke-width="3"/><text x="98.5" y="23.62" text-anchor="middle" class="st" font-size="17">only if you say yes</text></g>
+  <text x="32" y="910" class="small" fill="#A39A92"><tspan class="strong" fill="#FFF1E6">iPhone:</tspan> messages and music go straight to openBolle.</text>
+  <text x="32" y="938" class="small" fill="#A39A92"><tspan class="strong" fill="#FFF1E6">Android:</tspan> they go through the openBolle app.</text>
+  <g transform="translate(563 896) rotate(-3 61.5 16.5)"><rect x="0" y="3" width="123" height="33" rx="12" fill="#141416" opacity=".18"/><rect x="0" y="0" width="123" height="33" rx="12" fill="#FF9BB0" stroke="#141416" stroke-width="3"/><text x="61.5" y="21.9" text-anchor="middle" class="st" font-size="15">Voice: later</text></g>
+</svg>

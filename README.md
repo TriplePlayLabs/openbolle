@@ -9,6 +9,11 @@ openBolle is a driving companion built on open data. The **openBolle app** on yo
 
 The app, the site and the device menus are in Dutch.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="design/what-openbolle-does-dark.png">
+  <img src="design/what-openbolle-does-light.png" width="560" alt="What openBolle does. The openBolle app on iPhone and Android has the map, navigation, traffic and speed cameras, fuel and chargers nearby, and apps from the store. Over Bluetooth it gives the openBolle device the route, internet, messages and music. The device shows speed, the limit and fixed cameras from its own map without internet, has two eyes that react to your driving and a pet that grows up while you drive. Over Wi-Fi or the phone it only talks to the openBolle server: traffic from open data, apps from the store, anonymous traffic sharing only if you say yes, and signed updates. On iPhone messages and music go straight to the device, on Android through the app. Voice comes later.">
+</picture>
+
 ## The openBolle app
 
 The app is for iPhone and Android. It is in testing and not in the app stores yet.
@@ -27,7 +32,7 @@ Read more in [how it works](https://openbolle.nl/docs/hoe-het-werkt).
 
 The openBolle device is a round screen in a printed case, with GPS, a speaker and a battery. It runs BolleOS.
 
-- **Next to the app:** the phone's navigation shows on the device (arrow, distance, lanes), the device uses the phone's internet over Bluetooth, and the pet is saved in the app. Sensitive steps need a tap on the device itself.
+- **Next to the app:** the phone's navigation shows on the device (arrow, distance, lanes), the device uses the phone's internet over Bluetooth, on Android the app passes on music, calls and messages, and the pet is saved in the app. Sensitive steps need a tap on the device itself.
 - **On its own:** the device keeps working without the app. It shows your speed and the limit from its built-in map, warns for fixed speed cameras, navigates over Wi-Fi or a hotspot, and shows music, calls and messages from your iPhone. When nothing needs your attention, it looks at you with two eyes.
 
 Read more in the [openBolle device guide](https://openbolle.nl/docs/bolle).
@@ -61,6 +66,6 @@ All documentation is on [openbolle.nl](https://openbolle.nl/) (in Dutch):
 
 ## Licences
 
-The case and the mounts in [models/](models/) use CC BY-SA 4.0. The [design folder](design/) holds the artwork. Apps and the SDK have their own licences.
+The case and the mounts in [models/](models/) use CC BY-SA 4.0. The [design folder](design/) holds the artwork; `design/make_diagram.py` redraws the overview picture. Apps and the SDK have their own licences.
 
 openBolle is made by [TriplePlay Labs](https://github.com/TriplePlayLabs).
