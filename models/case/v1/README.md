@@ -80,7 +80,7 @@ Everything you need for one openBolle device. No programming or soldering: every
 | **Speaker** | Waveshare 8 Ω 2 W, type B: 30 × 20 × 6.8 mm, with a 2-pin 1.25 mm plug. | [Waveshare](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) |
 | **Battery** | A flat 3.7 V LiPo with a 2-pin 1.25 mm plug, size **802842** (8 × 28 × 42 mm) or **803040** (8 × 30 × 40 mm, about 1000 mAh). Print the rear shell that matches. | [Amazon (803040)](https://www.amazon.nl/dp/B0DPZNZ4D6) |
 | **USB-C cable** | A short cable from USB-C to a USB-C socket with a screw-on plate (20 mm wide, holes 16 mm apart). This is how you charge the device from the back. | [AliExpress](https://nl.aliexpress.com/item/1005009100645444.html) |
-| **Screws** | 8× 2 × 8 mm and 2× 2 × 4 mm. See [Screws](#screws) below. | [KING Microschroeven](#screws) |
+| **Screws** | All 2 × 8 mm: self-tapping screws for everything that goes into the plastic, and 3 ordinary M2 screws for the board. See [Screws](#screws) below. | [KING Microschroeven](#screws) |
 | **Filament** | PLA for indoor use. ASA or PETG if the device stays in the car, because they handle heat better. | |
 | Phone (optional) | An iPhone for messages, calls and music | |
 
@@ -97,14 +97,16 @@ Stainless steel screws from KING Microschroeven (Netherlands). They come in pack
 
 | screw | per device | where it goes | article no. | product page |
 |---|---|---|---|---|
-| Self-tapping screw for plastic, 2 × 8 mm, stainless steel (pack of 50) | 8 | 3 hold the board and the GPS antenna holder on the board holder, 5 close the case | A370-020-008 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
-| Self-tapping screw for plastic, 2 × 4 mm, stainless steel (pack of 50) | 2 | hold the USB-C socket plate from the inside | A370-020-004 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-4-mm-rvs-50-stuks.html) |
+| Self-tapping screw for plastic, 2 × 8 mm, stainless steel (pack of 50) | 7 | 2 close the case from the outside at the bottom, 3 fix the board holder into the screw holes of the front shell, 2 hold the USB-C socket plate from the inside | A370-020-008 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
+| Machine screw M2 × 8 mm, stainless steel (not self-tapping) | 3 | through the board holder and the GPS antenna holder into the metal standoffs of the board | | |
+
+Every screw is 2 × 8 mm. The three screws that go into the board are ordinary M2 machine screws, because they go into metal. Everything that goes into the plastic uses self-tapping screws.
 
 ## Assembly
 
-1. Screw the USB-C socket plate into the rear shell from the inside.
+1. Screw the USB-C socket plate into the rear shell from the inside with two self-tapping 2 × 8 mm screws.
 2. Put the speaker in and lead its wire through the cut-out in the left battery guide. Slide the battery in upright, wire at the top, until it clicks past the four nubs.
-3. Put the board on the board holder with the GPS antenna holder on top, and screw them together.
+3. Put the board on the board holder with the GPS antenna holder on top, and fix them with the three M2 × 8 mm machine screws into the board's metal standoffs.
 4. Plug the antenna into the board first, cable turned towards the bottom edge, and lead the cable up through the slot. Then click the antenna into its holder as in the click test.
 5. Plug in the angled connector, fold the ribbon cable and close the shells.
 
