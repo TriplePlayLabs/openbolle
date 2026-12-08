@@ -4,6 +4,8 @@ A clip-on mount for the openBolle device ([case v1](../../../case/v1/)). It clam
 
 ![mount](mount.png)
 
+The side that faces the driver carries the openBolle mark (the round figure with two feet and a wink), 11 mm tall and recessed 0.6 mm. Its lines and the ribs between them are at least 0.6 mm wide for a 0.4 mm nozzle. The render shades the mark darker so you can see it; the print is one colour.
+
 ## Files
 
 | file | what |
