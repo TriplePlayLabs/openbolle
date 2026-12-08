@@ -98,7 +98,7 @@ Stainless steel screws from KING Microschroeven (Netherlands). They come in pack
 | screw | per device | where it goes | article no. | product page |
 |---|---|---|---|---|
 | Self-tapping screw for plastic, 2 × 8 mm, stainless steel (pack of 50) | 7 | 2 close the case from the outside at the bottom, 3 fix the board holder into the screw holes of the front shell, 2 hold the USB-C socket plate from the inside, each with a printed spacer under the head | A370-020-008 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
-| Machine screw M2 × 8 mm, stainless steel (not self-tapping) | 3 | through the board holder and the GPS antenna holder into the metal standoffs of the board | | |
+| Machine screw M2 × 8 mm, hex socket, stainless steel (not self-tapping) | 3 | through the board holder and the GPS antenna holder into the metal standoffs of the board | | |
 
 Every screw is 2 × 8 mm. The three screws that go into the board are ordinary M2 machine screws, because they go into metal. Everything that goes into the plastic uses self-tapping screws. No washers and no other screw lengths are needed. The two printed spacers at the USB-C plate are needed, though: without them the 8 mm screws would come through the back of the case.
 
