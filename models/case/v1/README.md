@@ -6,7 +6,7 @@ The printed case for the openBolle device: a round shell in two parts around the
 |---|---|
 | [plates/](plates/) | ready-made 3MF print plates |
 | [stl/](stl/) | the individual parts as STL files, already in print orientation |
-| [images/](images/) | top views of the plates and the two rear shells |
+| [images/](images/) | top views of the plates, the two rear shells and the back of the rear shell |
 
 The same files are also attached to each [release](https://github.com/TriplePlayLabs/openbolle/releases): the 3MF plates and `openbolle-case-v1-stl.zip`.
 
@@ -20,6 +20,14 @@ Two flat 8 mm LiPo batteries are common. Only the rear shell differs; every othe
 | **803040** (wide) | 8 × 30 × 40 mm | [`openbolle-case-v1-accu-803040.3mf`](plates/openbolle-case-v1-accu-803040.3mf) | [`openbolle-case-v1-accu-803040-click-test.3mf`](plates/openbolle-case-v1-accu-803040-click-test.3mf) |
 
 ![the two rear shells: the battery bay for 802842 (top) and 803040 (bottom)](images/rear-shells-802842-803040.png)
+
+## Logo on the back
+
+The back of the rear shell carries the openBolle mark (the round figure with two feet and a wink), 14 mm tall and recessed 0.6 mm, below the two speaker openings. It sits on the print bed, so the first three layers print it; the recess is bridged in the fourth layer, no supports. Its lines and the ribs between them are at least 0.6 mm wide for a 0.4 mm nozzle. The click test carries the same mark, so you can check how it prints. Turn on elephant-foot compensation in your slicer (about 0.1–0.15 mm) so the small openings in the first layer stay open.
+
+![the back of the rear shell with the openBolle mark](images/rear-shell-back.png)
+
+The render shades the logo darker so you can see it; the print is one colour.
 
 ## Print the click test first
 
