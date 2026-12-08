@@ -1,45 +1,75 @@
 # openBolle case v1
 
-The print files are in this folder:
+The printed case for the openBolle device: a round shell in two parts around the Waveshare ESP32-S3-Touch-AMOLED-1.75 board, with room for the GPS antenna, the speaker, a battery and a USB-C socket in the back. The GPS antenna lies flat in its own holder, as far from the battery as the layout allows.
 
 | folder | what |
 |---|---|
-| [plates/](plates/) | ready-made 3MF print plates, one or three cases per plate |
-| [stl/](stl/) | the individual parts as STL files |
+| [plates/](plates/) | ready-made 3MF print plates |
+| [stl/](stl/) | the individual parts as STL files, already in print orientation |
+| [images/](images/) | top views of the plates and the two rear shells |
 
 The same files are also attached to each [release](https://github.com/TriplePlayLabs/openbolle/releases): the 3MF plates and `openbolle-case-v1-stl.zip`.
 
+## Choose your battery
+
+Two flat 8 mm LiPo batteries are common. Only the rear shell differs; every other part is the same. Pick the files that match your battery.
+
+| battery | size (thick × wide × long) | everything on one plate | click test |
+|---|---|---|---|
+| **802842** (narrow) | 8 × 28 × 42 mm | [`openbolle-case-v1-accu-802842.3mf`](plates/openbolle-case-v1-accu-802842.3mf) | [`openbolle-case-v1-accu-802842-click-test.3mf`](plates/openbolle-case-v1-accu-802842-click-test.3mf) |
+| **803040** (wide) | 8 × 30 × 40 mm | [`openbolle-case-v1-accu-803040.3mf`](plates/openbolle-case-v1-accu-803040.3mf) | [`openbolle-case-v1-accu-803040-click-test.3mf`](plates/openbolle-case-v1-accu-803040-click-test.3mf) |
+
+![the two rear shells: the battery bay for 802842 (top) and 803040 (bottom)](images/rear-shells-802842-803040.png)
+
+## Print the click test first
+
+The click test is a small piece of the rear wall with the battery clips and the speaker tabs, plus the GPS antenna holder. Print it for your battery (0.2 mm layers, PLA, any colour).
+
+- **Battery:** slide it into the piece of rear wall. It should click past the four small nubs, sit firmly and come out again when you push a side guide aside with a fingernail.
+- **GPS antenna:** lay it in the holder, ceramic side down towards the frame and the edge where the cable comes out at the bottom. Slide the right side under the fixed hook, then press the left side down until the spring arm clicks. It should lie flat without being squeezed. To take it out, push the spring arm outwards and lift the left side.
+
+If both fit, print the case.
+
 ## Printing
 
-**Start with the two single-colour plates.** For one case, print [`plates/openbolle-case-v1-1x-zwart.3mf`](plates/openbolle-case-v1-1x-zwart.3mf) in black (front shell and board holder). Then print [`plates/openbolle-case-v1-1x-kleur.3mf`](plates/openbolle-case-v1-1x-kleur.3mf) in orange, blue or your chosen colour (rear shell and button). Use the matching `3x` pair for three cases. Each of these jobs uses one spool.
-
-The plain `1x` and `3x` plates contain all four parts per case for a single-colour job. The `two-colour` plates contain the same parts with two colours assigned. Check the spool mapping in your slicer.
+- Made for a **Bambu Lab** printer with a 256 × 256 mm bed. Other printers with the same bed size work too.
+- The 3MF files are bare: no printer, process or filament settings. Choose your own profiles in the slicer. Every part starts right of x = 21 mm.
+- Two colours: **black** for the front shell, board holder, button, antenna holder and spacers, **orange** (or your own colour) for the rear shell. When you open a file, Bambu Studio asks how to map the two colours to your filaments. That is normal.
+- The plate with everything is full. On a full plate the thin edges of the board holder and the spacers can come loose. If that happens, print the separate plates below instead.
+- No supports needed.
 
 | plate | what |
 |---|---|
-| [`openbolle-case-v1-1x-zwart.3mf`](plates/openbolle-case-v1-1x-zwart.3mf) | one case: front shell and board holder, for black |
-| [`openbolle-case-v1-1x-kleur.3mf`](plates/openbolle-case-v1-1x-kleur.3mf) | one case: rear shell and button, for your colour |
-| [`openbolle-case-v1-3x-zwart.3mf`](plates/openbolle-case-v1-3x-zwart.3mf) | three cases: front shells and board holders |
-| [`openbolle-case-v1-3x-kleur.3mf`](plates/openbolle-case-v1-3x-kleur.3mf) | three cases: rear shells and buttons |
-| [`openbolle-case-v1-1x.3mf`](plates/openbolle-case-v1-1x.3mf) | one case, all four parts, one colour |
-| [`openbolle-case-v1-3x.3mf`](plates/openbolle-case-v1-3x.3mf) | three cases, all parts, one colour |
-| [`openbolle-case-v1-1x-two-colour.3mf`](plates/openbolle-case-v1-1x-two-colour.3mf) | one case, two colours assigned |
-| [`openbolle-case-v1-3x-two-colour.3mf`](plates/openbolle-case-v1-3x-two-colour.3mf) | three cases, two colours assigned |
+| `openbolle-case-v1-accu-<battery>.3mf` | all parts of one case on one plate |
+| `openbolle-case-v1-accu-<battery>-click-test.3mf` | the click test (print first) |
+| `openbolle-case-v1-accu-<battery>-shells-two-colour.3mf` | front shell (black) and rear shell (colour) |
+| `openbolle-case-v1-accu-<battery>-shells-one-colour.3mf` | the same two shells, one colour |
+| [`openbolle-case-v1-board-holder.3mf`](plates/openbolle-case-v1-board-holder.3mf) | board holder with snap-off brim, and the power button |
+| [`openbolle-case-v1-small-parts.3mf`](plates/openbolle-case-v1-small-parts.3mf) | GPS antenna holder and three spacers |
 
-Use a clean 256 × 256 mm bed and the printer, plate and filament profiles that worked for your individual parts. Keep the supplied positions and orientations. Print by layer. Add a **5 mm outer brim** to the board holder and rear shell. In the preview, check the brims against your printer's usable area and leave room for any purge tower. If the tower will not fit, use the separate colour plates. Watch the holder's first layer. Stop if an edge lifts. You do not need supports.
+Replace `<battery>` with `802842` or `803040`.
 
-The small screw spacers print separately. In [stl/](stl/), choose [`5_afstandsring_met_rand.stl`](stl/5_afstandsring_met_rand.stl) for a spacer with a snap-off brim, or [`5_afstandsring.stl`](stl/5_afstandsring.stl) for the plain one. Print three per case, plus any spares.
+**After printing:** break off the brim around the small spring arm of the board holder (at the tabs) so the arm springs freely, and break the brim off the spacers. Check that the spring arm of the antenna holder moves freely.
 
-The four main parts are also there as individual STLs:
+## Printed parts
 
-| file | part | what goes in it |
-|---|---|---|
-| [`1_voorschaal.stl`](stl/1_voorschaal.stl) | front shell | goes around the screen |
-| [`2_achterschaal.stl`](stl/2_achterschaal.stl) | rear shell | GPS antenna, speaker, battery and USB-C socket, with the logo |
-| [`3_bordhouder.stl`](stl/3_bordhouder.stl) | board holder | the board is screwed onto it |
-| [`4_powerknop.stl`](stl/4_powerknop.stl) | power button | a cap over the board's power button |
+![all parts on one plate, battery 802842](images/plate-accu-802842.png)
 
-## Parts list
+| file | part | colour | count | what it does |
+|---|---|---|---|---|
+| [`1_front-shell.stl`](stl/1_front-shell.stl) | front shell | black | 1 | goes around the screen |
+| [`2_rear-shell-802842.stl`](stl/2_rear-shell-802842.stl) or [`2_rear-shell-803040.stl`](stl/2_rear-shell-803040.stl) | rear shell | colour | 1 | holds the speaker, the battery and the USB-C socket, with the logo |
+| [`3_board-holder.stl`](stl/3_board-holder.stl) | board holder | black | 1 | the board is screwed onto it |
+| [`4_power-button.stl`](stl/4_power-button.stl) | power button | black | 1 | a cap over the board's power button |
+| [`5_spacer.stl`](stl/5_spacer.stl) | spacer | black | 2 (3 on the plate, 1 spare) | screw spacer with a snap-off brim |
+| [`6_gps-antenna-holder.stl`](stl/6_gps-antenna-holder.stl) | GPS antenna holder | black | 1 | sits on the board under the board screws; the antenna clicks into it |
+| [`click-test-rear-wall-802842.stl`](stl/click-test-rear-wall-802842.stl) / [`click-test-rear-wall-803040.stl`](stl/click-test-rear-wall-803040.stl) | click test | any | 1 | piece of rear wall with the battery clips |
+
+The labels in the plate pictures use the internal part names; the numbers match the files above.
+
+![all parts on one plate, battery 803040](images/plate-accu-803040.png)
+
+## Parts to buy
 
 Everything you need for one openBolle device. No programming or soldering: everything uses small plugs and small screws. The full build guide (in Dutch) is at [openbolle.nl/docs/bolle/zelf-bouwen](https://openbolle.nl/docs/bolle/zelf-bouwen).
 
@@ -48,15 +78,14 @@ Everything you need for one openBolle device. No programming or soldering: every
 | **Board** | Waveshare **ESP32-S3-Touch-AMOLED-1.75**, the version **with GPS** (the box says -G). A round screen with two microphones and connectors for a speaker and a battery. | [AliExpress (GPS version)](https://nl.aliexpress.com/item/1005009067973350.html) · [Amazon (complete set)](https://www.amazon.nl/dp/B0F7XWWMJW) · [Waveshare manual](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.75) |
 | **GPS antenna** | A flat 27 × 27 mm square with a small plug. Comes with the GPS version. Without the antenna the device cannot find where it is. | included with the board |
 | **Speaker** | Waveshare 8 Ω 2 W, type B: 30 × 20 × 6.8 mm, with a 2-pin 1.25 mm plug. | [Waveshare](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) |
-| **Battery** | A flat 3.7 V LiPo, size **803040** (40 × 30 × 8 mm), 1000 mAh, with a 2-pin 1.25 mm plug. | [Amazon](https://www.amazon.nl/dp/B0DPZNZ4D6) |
+| **Battery** | A flat 3.7 V LiPo with a 2-pin 1.25 mm plug, size **802842** (8 × 28 × 42 mm) or **803040** (8 × 30 × 40 mm, about 1000 mAh). Print the rear shell that matches. | [Amazon (803040)](https://www.amazon.nl/dp/B0DPZNZ4D6) |
 | **USB-C cable** | A short cable from USB-C to a USB-C socket with a screw-on plate (20 mm wide, holes 16 mm apart). This is how you charge the device from the back. | [AliExpress](https://nl.aliexpress.com/item/1005009100645444.html) |
 | **Screws** | 8× 2 × 8 mm and 2× 2 × 4 mm. See [Screws](#screws) below. | [KING Microschroeven](#screws) |
-| **Washers** | 3 small metal M2 washers. They go under the board's screws. | hardware store |
 | **Filament** | PLA for indoor use. ASA or PETG if the device stays in the car, because they handle heat better. | |
 | Phone (optional) | An iPhone for messages, calls and music | |
 
 > [!CAUTION]
-> **Check the battery polarity.** Another battery of the same size is fine, but **check which wire is plus** before you connect it. The red wire is plus. Compare it with the **+** at the battery connector on the board. Many cheap batteries have the plug the other way round. Connect it the wrong way and the board breaks.
+> **Check the battery polarity.** Before you connect a battery, **check which wire is plus**. The red wire is plus. Compare it with the **+** at the battery connector on the board. Many cheap batteries have the plug the other way round. Connect it the wrong way and the board breaks.
 >
 > In shops the plug is called MX1.25, PH1.25 or Micro JST 1.25. It is 2 pins at 1.25 mm pitch.
 
@@ -64,16 +93,23 @@ The speaker has the same plug. For a speaker it does not matter which way round 
 
 ### Screws
 
-Stainless steel screws from KING Microschroeven (Netherlands). They come in packs of 50 or 25, so one pack is enough for several devices.
+Stainless steel screws from KING Microschroeven (Netherlands). They come in packs of 50, so one pack is enough for several devices.
 
 | screw | per device | where it goes | article no. | product page |
 |---|---|---|---|---|
-| Self-tapping screw for plastic, 2 × 8 mm, stainless steel (pack of 50) | 8 | 3 hold the board on the board holder (with a washer under each head), 5 close the case | A370-020-008 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
-| Self-tapping screw for plastic, 2 × 4 mm, stainless steel (pack of 50) | 2 | hold the USB-C socket plate from the inside. Do not use longer screws, or the tip comes through the back. | A370-020-004 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-4-mm-rvs-50-stuks.html) |
-| Socket head cap screw M2 × 5, stainless steel A2, DIN 912 (pack of 25) | optional | not used in the current assembly steps | A310-020-005 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/bzk-inbusschroef-rvs-din-916-m2x5-25stuks.html) |
+| Self-tapping screw for plastic, 2 × 8 mm, stainless steel (pack of 50) | 8 | 3 hold the board and the GPS antenna holder on the board holder, 5 close the case | A370-020-008 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
+| Self-tapping screw for plastic, 2 × 4 mm, stainless steel (pack of 50) | 2 | hold the USB-C socket plate from the inside | A370-020-004 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-4-mm-rvs-50-stuks.html) |
 
 ## Assembly
 
-The step-by-step assembly is in the build guide (in Dutch): [openbolle.nl/docs/bolle/zelf-bouwen](https://openbolle.nl/docs/bolle/zelf-bouwen#in-elkaar-zetten).
+1. Screw the USB-C socket plate into the rear shell from the inside.
+2. Put the speaker in and lead its wire through the cut-out in the left battery guide. Slide the battery in upright, wire at the top, until it clicks past the four nubs.
+3. Put the board on the board holder with the GPS antenna holder on top, and screw them together.
+4. Plug the antenna into the board first, cable turned towards the bottom edge, and lead the cable up through the slot. Then click the antenna into its holder as in the click test.
+5. Plug in the angled connector, fold the ribbon cable and close the shells.
 
-Design © 2026 TriplePlay Labs · [openbolle.nl](https://openbolle.nl) · [Licence](LICENSE)
+The step-by-step guide with photos is in the build guide (in Dutch): [openbolle.nl/docs/bolle/zelf-bouwen](https://openbolle.nl/docs/bolle/zelf-bouwen#in-elkaar-zetten).
+
+## Licence
+
+Design © 2026 TriplePlay Labs · [openbolle.nl](https://openbolle.nl) · CC BY-SA 4.0 ([licence](LICENSE))
