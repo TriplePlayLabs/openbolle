@@ -1,6 +1,6 @@
 # Mounts
 
-Mounts hold Bolle in the car. They are sorted by car brand, then by model and position. Every mount fits case v1.
+Mounts hold the openBolle device in the car. They are sorted by car brand, then by model and position. Every mount fits case v1.
 
 | brand | mount | fits |
 |---|---|---|
@@ -9,6 +9,6 @@ Mounts hold Bolle in the car. They are sorted by car brand, then by model and po
 
 Print the click test in a mount's folder first, then the mount itself.
 
-Is your car missing? Ask on [openbolle.nl](https://openbolle.nl) or open an [issue](https://github.com/jolynstudios/openbolle/issues).
+Is your car missing? Ask on [openbolle.nl](https://openbolle.nl) or open an [issue](https://github.com/TriplePlayLabs/openbolle/issues).
 
 The mounts use CC BY-SA 4.0 ([licence](../case/v1/LICENSE)).

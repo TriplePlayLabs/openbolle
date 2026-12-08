@@ -7,7 +7,7 @@ The print files are in this folder:
 | [plates/](plates/) | ready-made 3MF print plates, one or three cases per plate |
 | [stl/](stl/) | the individual parts as STL files |
 
-The same files are also attached to each [release](https://github.com/jolynstudios/openbolle/releases): the 3MF plates and `openbolle-case-v1-stl.zip`.
+The same files are also attached to each [release](https://github.com/TriplePlayLabs/openbolle/releases): the 3MF plates and `openbolle-case-v1-stl.zip`.
 
 ## Printing
 
@@ -41,18 +41,18 @@ The four main parts are also there as individual STLs:
 
 ## Parts list
 
-Everything you need for one Bolle. No programming or soldering: everything uses small plugs and small screws. The full build guide (in Dutch) is at [openbolle.nl/docs/bolle/zelf-bouwen](https://openbolle.nl/docs/bolle/zelf-bouwen).
+Everything you need for one openBolle device. No programming or soldering: everything uses small plugs and small screws. The full build guide (in Dutch) is at [openbolle.nl/docs/bolle/zelf-bouwen](https://openbolle.nl/docs/bolle/zelf-bouwen).
 
 | part | details | buy |
 |---|---|---|
 | **Board** | Waveshare **ESP32-S3-Touch-AMOLED-1.75**, the version **with GPS** (the box says -G). A round screen with two microphones and connectors for a speaker and a battery. | [AliExpress (GPS version)](https://nl.aliexpress.com/item/1005009067973350.html) · [Amazon (complete set)](https://www.amazon.nl/dp/B0F7XWWMJW) · [Waveshare manual](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.75) |
-| **GPS antenna** | A flat 27 × 27 mm square with a small plug. Comes with the GPS version. Without the antenna Bolle cannot find where it is. | included with the board |
+| **GPS antenna** | A flat 27 × 27 mm square with a small plug. Comes with the GPS version. Without the antenna the device cannot find where it is. | included with the board |
 | **Speaker** | Waveshare 8 Ω 2 W, type B: 30 × 20 × 6.8 mm, with a 2-pin 1.25 mm plug. | [Waveshare](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) |
 | **Battery** | A flat 3.7 V LiPo, size **803040** (40 × 30 × 8 mm), 1000 mAh, with a 2-pin 1.25 mm plug. | [Amazon](https://www.amazon.nl/dp/B0DPZNZ4D6) |
-| **USB-C cable** | A short cable from USB-C to a USB-C socket with a screw-on plate (20 mm wide, holes 16 mm apart). This is how you charge Bolle from the back. | [AliExpress](https://nl.aliexpress.com/item/1005009100645444.html) |
+| **USB-C cable** | A short cable from USB-C to a USB-C socket with a screw-on plate (20 mm wide, holes 16 mm apart). This is how you charge the device from the back. | [AliExpress](https://nl.aliexpress.com/item/1005009100645444.html) |
 | **Screws** | 8× 2 × 8 mm and 2× 2 × 4 mm. See [Screws](#screws) below. | [KING Microschroeven](#screws) |
 | **Washers** | 3 small metal M2 washers. They go under the board's screws. | hardware store |
-| **Filament** | PLA for indoor use. ASA or PETG if Bolle stays in the car, because they handle heat better. | |
+| **Filament** | PLA for indoor use. ASA or PETG if the device stays in the car, because they handle heat better. | |
 | Phone (optional) | An iPhone for messages, calls and music | |
 
 > [!CAUTION]
@@ -64,9 +64,9 @@ The speaker has the same plug. For a speaker it does not matter which way round 
 
 ### Screws
 
-Stainless steel screws from KING Microschroeven (Netherlands). They come in packs of 50 or 25, so one pack is enough for several Bolles.
+Stainless steel screws from KING Microschroeven (Netherlands). They come in packs of 50 or 25, so one pack is enough for several devices.
 
-| screw | per Bolle | where it goes | article no. | product page |
+| screw | per device | where it goes | article no. | product page |
 |---|---|---|---|---|
 | Self-tapping screw for plastic, 2 × 8 mm, stainless steel (pack of 50) | 8 | 3 hold the board on the board holder (with a washer under each head), 5 close the case | A370-020-008 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
 | Self-tapping screw for plastic, 2 × 4 mm, stainless steel (pack of 50) | 2 | hold the USB-C socket plate from the inside. Do not use longer screws, or the tip comes through the back. | A370-020-004 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-4-mm-rvs-50-stuks.html) |
@@ -76,4 +76,4 @@ Stainless steel screws from KING Microschroeven (Netherlands). They come in pack
 
 The step-by-step assembly is in the build guide (in Dutch): [openbolle.nl/docs/bolle/zelf-bouwen](https://openbolle.nl/docs/bolle/zelf-bouwen#in-elkaar-zetten).
 
-Design © 2026 openBolle · [openbolle.nl](https://openbolle.nl) · [Licence](LICENSE)
+Design © 2026 TriplePlay Labs · [openbolle.nl](https://openbolle.nl) · [Licence](LICENSE)
