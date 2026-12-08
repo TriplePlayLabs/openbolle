@@ -32,7 +32,7 @@ If both fit, print the case.
 
 ## Printing
 
-- Made for a **Bambu Lab** printer with a 256 × 256 mm bed. Other printers with the same bed size work too.
+- Made and tested on a **Bambu Lab X2D** (256 × 256 mm bed). Other printers with the same bed size work too.
 - The 3MF files are bare: no printer, process or filament settings. Choose your own profiles in the slicer. Every part starts right of x = 21 mm.
 - Two colours: **black** for the front shell, board holder, button, antenna holder and spacers, **orange** (or your own colour) for the rear shell. When you open a file, Bambu Studio asks how to map the two colours to your filaments. That is normal.
 - The plate with everything is full. On a full plate the thin edges of the board holder and the spacers can come loose. If that happens, print the separate plates below instead.
@@ -45,7 +45,7 @@ If both fit, print the case.
 | `openbolle-case-v1-accu-<battery>-shells-two-colour.3mf` | front shell (black) and rear shell (colour) |
 | `openbolle-case-v1-accu-<battery>-shells-one-colour.3mf` | the same two shells, one colour |
 | [`openbolle-case-v1-board-holder.3mf`](plates/openbolle-case-v1-board-holder.3mf) | board holder with snap-off brim, and the power button |
-| [`openbolle-case-v1-small-parts.3mf`](plates/openbolle-case-v1-small-parts.3mf) | GPS antenna holder and three spacers |
+| [`openbolle-case-v1-small-parts.3mf`](plates/openbolle-case-v1-small-parts.3mf) | GPS antenna holder and three spacers (2 needed, 1 spare) |
 
 Replace `<battery>` with `802842` or `803040`.
 
@@ -61,7 +61,7 @@ Replace `<battery>` with `802842` or `803040`.
 | [`2_rear-shell-802842.stl`](stl/2_rear-shell-802842.stl) or [`2_rear-shell-803040.stl`](stl/2_rear-shell-803040.stl) | rear shell | colour | 1 | holds the speaker, the battery and the USB-C socket, with the logo |
 | [`3_board-holder.stl`](stl/3_board-holder.stl) | board holder | black | 1 | the board is screwed onto it |
 | [`4_power-button.stl`](stl/4_power-button.stl) | power button | black | 1 | a cap over the board's power button |
-| [`5_spacer.stl`](stl/5_spacer.stl) | spacer | black | 2 (3 on the plate, 1 spare) | screw spacer with a snap-off brim |
+| [`5_spacer.stl`](stl/5_spacer.stl) | spacer | black | 2 (3 on the plate, 1 spare) | 2 mm ring under the head of each USB-C plate screw, printed with a snap-off brim |
 | [`6_gps-antenna-holder.stl`](stl/6_gps-antenna-holder.stl) | GPS antenna holder | black | 1 | sits on the board under the board screws; the antenna clicks into it |
 | [`click-test-rear-wall-802842.stl`](stl/click-test-rear-wall-802842.stl) / [`click-test-rear-wall-803040.stl`](stl/click-test-rear-wall-803040.stl) | click test | any | 1 | piece of rear wall with the battery clips |
 
@@ -80,7 +80,7 @@ Everything you need for one openBolle device. No programming or soldering: every
 | **Speaker** | Waveshare 8 Ω 2 W, type B: 30 × 20 × 6.8 mm, with a 2-pin 1.25 mm plug. | [Waveshare](https://www.waveshare.com/product/displays/accessories/speakers/8ohm-2w-speaker-b.htm) |
 | **Battery** | A flat 3.7 V LiPo with a 2-pin 1.25 mm plug, size **802842** (8 × 28 × 42 mm) or **803040** (8 × 30 × 40 mm, about 1000 mAh). Print the rear shell that matches. | [Amazon (803040)](https://www.amazon.nl/dp/B0DPZNZ4D6) |
 | **USB-C cable** | A short cable from USB-C to a USB-C socket with a screw-on plate (20 mm wide, holes 16 mm apart). This is how you charge the device from the back. | [AliExpress](https://nl.aliexpress.com/item/1005009100645444.html) |
-| **Screws** | All 2 × 8 mm: self-tapping screws for everything that goes into the plastic, and 3 ordinary M2 screws for the board. See [Screws](#screws) below. | [KING Microschroeven](#screws) |
+| **Screws** | All 2 × 8 mm, stainless steel: 7 self-tapping screws for the plastic and 3 ordinary M2 screws for the board. See [Screws](#screws) below. | [KING Microschroeven](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
 | **Filament** | PLA for indoor use. ASA or PETG if the device stays in the car, because they handle heat better. | |
 | Phone (optional) | An iPhone for messages, calls and music | |
 
@@ -97,14 +97,14 @@ Stainless steel screws from KING Microschroeven (Netherlands). They come in pack
 
 | screw | per device | where it goes | article no. | product page |
 |---|---|---|---|---|
-| Self-tapping screw for plastic, 2 × 8 mm, stainless steel (pack of 50) | 7 | 2 close the case from the outside at the bottom, 3 fix the board holder into the screw holes of the front shell, 2 hold the USB-C socket plate from the inside | A370-020-008 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
+| Self-tapping screw for plastic, 2 × 8 mm, stainless steel (pack of 50) | 7 | 2 close the case from the outside at the bottom, 3 fix the board holder into the screw holes of the front shell, 2 hold the USB-C socket plate from the inside, each with a printed spacer under the head | A370-020-008 | [kingmicroschroeven.nl](https://www.kingmicroschroeven.nl/plaatschroef-voor-kunststof-2-x-8-mm-rvs-50-stuks.html) |
 | Machine screw M2 × 8 mm, stainless steel (not self-tapping) | 3 | through the board holder and the GPS antenna holder into the metal standoffs of the board | | |
 
-Every screw is 2 × 8 mm. The three screws that go into the board are ordinary M2 machine screws, because they go into metal. Everything that goes into the plastic uses self-tapping screws.
+Every screw is 2 × 8 mm. The three screws that go into the board are ordinary M2 machine screws, because they go into metal. Everything that goes into the plastic uses self-tapping screws. No washers and no other screw lengths are needed. The two printed spacers at the USB-C plate are needed, though: without them the 8 mm screws would come through the back of the case.
 
 ## Assembly
 
-1. Screw the USB-C socket plate into the rear shell from the inside with two self-tapping 2 × 8 mm screws.
+1. Screw the USB-C socket plate into the rear shell from the inside with two self-tapping 2 × 8 mm screws, each through a printed spacer: screw, spacer, plate.
 2. Put the speaker in and lead its wire through the cut-out in the left battery guide. Slide the battery in upright, wire at the top, until it clicks past the four nubs.
 3. Put the board on the board holder with the GPS antenna holder on top, and fix them with the three M2 × 8 mm machine screws into the board's metal standoffs.
 4. Plug the antenna into the board first, cable turned towards the bottom edge, and lead the cable up through the slot. Then click the antenna into its holder as in the click test.
