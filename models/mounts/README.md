@@ -11,4 +11,4 @@ Print the click test in a mount's folder first, then the mount itself.
 
 Is your car missing? Ask on [openbolle.nl](https://openbolle.nl) or open an [issue](https://github.com/TriplePlayLabs/openbolle/issues).
 
-The mounts use CC BY-SA 4.0 ([licence](../case/v1/LICENSE)).
+The mounts use CC BY-SA 4.0 ([licence](../case/LICENSE)).

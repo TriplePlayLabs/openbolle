@@ -1,6 +1,6 @@
 # Universal carrier with coupling
 
-A round stick-on carrier for the openBolle device ([case v1](../../../case/v1/)) on any flat dashboard, held with 3M VHB tape. On top sits the long **coupling**: you press the device straight onto it and pull it straight off. No sliding, no magnet. The same coupling also fits the [Tesla mount](../../tesla/model-3-y-dashboard/).
+A round stick-on carrier for the openBolle device ([case](../../../case/)) on any flat dashboard, held with 3M VHB tape. On top sits the long **coupling**: you press the device straight onto it and pull it straight off. No sliding, no magnet. The same coupling also fits the [Tesla mount](../../tesla/model-3-y-dashboard/).
 
 ![carrier](carrier.png)
 
@@ -56,4 +56,4 @@ The renders shade the logo darker so you can see it; the print is one colour.
 - When braking, only the nubs keep the device from sliding out of the open end of the slot. Check with the click test that the device resists a firm push along the slot, also when warm.
 - If it rattles, stick a strip of thin felt on top of the coupling. If the click is too heavy, use the thinner spring.
 
-Design © 2026 TriplePlay Labs · [openbolle.nl](https://openbolle.nl) · CC BY-SA 4.0 ([licence](../../../case/v1/LICENSE))
+Design © 2026 TriplePlay Labs · [openbolle.nl](https://openbolle.nl) · CC BY-SA 4.0 ([licence](../../../case/LICENSE))
