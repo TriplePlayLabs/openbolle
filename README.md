@@ -59,7 +59,7 @@ The source of BolleOS and of the app is private. BolleOS is distributed as a sig
 
 ## Build your own openBolle
 
-Start with the [build guide](https://openbolle.nl/docs/bolle). It lists the parts and explains how to put them together. The case print files and the full parts list, including the screws, are in [models/case/v1/](models/case/v1/), which also explains how to print them. The same files are attached to each [release](https://github.com/TriplePlayLabs/openbolle/releases). Then connect the device by USB and open the [installer](https://openbolle.nl/installeren) in Chrome or Edge.
+Start with the [build guide](https://openbolle.nl/docs/bolle). It lists the parts and explains how to put them together. The case print files and the full parts list, including the screws, are in [models/case/v1/](models/case/v1/), which also explains how to print them. Then connect the device by USB and open the [installer](https://openbolle.nl/installeren) in Chrome or Edge.
 
 For the car, print a mount from [models/mounts/](models/mounts/), sorted by car brand. There is one for the [Tesla Model 3 and Model Y dashboard](models/mounts/tesla/model-3-y-dashboard/) and a [universal carrier with coupling](models/mounts/universal/carrier-with-coupling/) for any flat dashboard.
 
