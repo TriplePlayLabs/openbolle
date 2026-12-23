@@ -8,7 +8,6 @@ The printed case for the openBolle device: a round shell in two parts around the
 | [stl/](stl/) | the individual parts as STL files, already in print orientation |
 | [images/](images/) | top views of the plates, the two rear shells and the back of the rear shell |
 
-The same files are also attached to each [release](https://github.com/TriplePlayLabs/openbolle/releases): the 3MF plates and `openbolle-case-v1-stl.zip`.
 
 ## Choose your battery
 
