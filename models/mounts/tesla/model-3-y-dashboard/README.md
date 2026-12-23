@@ -36,6 +36,6 @@ The mount files use **0,35**. If a lower number feels better, change `KLIK_OVER`
 
 ## Fit
 
-The tongue was checked against the case v1 model: 0.18 mm clearance on the sides, 0.20 mm on top and at the stop, and 0.10 mm under the device. Nothing overlaps.
+The tongue was checked against the model of the first case; the slot in the case has not changed since: 0.18 mm clearance on the sides, 0.20 mm on top and at the stop, and 0.10 mm under the device. Nothing overlaps.
 
 Design © 2026 TriplePlay Labs · [openbolle.nl](https://openbolle.nl) · CC BY-SA 4.0 ([licence](../../../case/LICENSE))

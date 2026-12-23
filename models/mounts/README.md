@@ -1,6 +1,6 @@
 # Mounts
 
-Mounts hold the openBolle device in the car. They are sorted by car brand, then by model and position. Every mount fits case v1.
+Mounts hold the openBolle device in the car. They are sorted by car brand, then by model and position. Every mount fits the case in this repository.
 
 | brand | mount | fits |
 |---|---|---|
