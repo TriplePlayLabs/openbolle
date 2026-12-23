@@ -5,7 +5,7 @@ The printed case for the openBolle device: a round shell in two parts around the
 Everything here belongs together: one design, always the newest (December 2026).
 
 > [!IMPORTANT]
-> **This design has not been test-printed yet.** The fit was checked in the 3D model only. If you print it, start with the click test and the two shells, and check the seam before you put the electronics in.
+> **We printed this design and it fits.** Every printer is a little different, so start with the click test and the two shells, and check the seam before you put the electronics in.
 
 ![the inside of the front shell and the rear shell](images/shells.png)
 
