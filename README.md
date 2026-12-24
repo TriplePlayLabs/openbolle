@@ -50,7 +50,7 @@ Read more in the [openBolle device guide](https://openbolle.nl/docs/bolle).
 
 ## What is open
 
-- **Free where it matters.** The core of openBolle is free, and what keeps you driving safely (speed cameras, the limit, hazards, navigation) stays free.
+- **Free.** openBolle is free, and what keeps you driving safely (speed cameras, the limit, hazards, navigation) stays free.
 - **Open data.** openBolle runs on open sources that allow commercial use, such as OpenStreetMap, NDW traffic data and PDOK addresses. The openBolle server fetches and caches them, so the app and the device talk to openbolle.nl only. The few exceptions (such as the map tiles in the app) are listed too. The [sources page](https://openbolle.nl/docs/hoe-het-werkt/bronnen) names every source, its licence and the required attribution.
 - **An open device.** The openBolle device is never locked down. You build it yourself and you can always flash your own software over USB.
 - **Signed updates.** BolleOS only accepts over-the-air updates signed by openBolle. The signed bundles are attached to each [release](https://github.com/TriplePlayLabs/openbolle/releases).
