@@ -5,6 +5,8 @@
 
 # openBolle
 
+**Help build an open platform.** Make an app, improve the case, fix a speed limit in OpenStreetMap or [share an idea](https://github.com/TriplePlayLabs/openbolle/issues).
+
 openBolle is a driving companion built on open data. The **openBolle app** on your phone is the heart of it. The **openBolle device**, a small round screen for the dashboard that you build yourself, is the companion next to the app. The app works fine without the device.
 
 The app, the site and the device menus are in Dutch.
